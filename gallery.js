@@ -4,7 +4,7 @@
  document.addEventListener('keydown',e=>{if(e.key==='Escape')menus.forEach(m=>{if(m.open){m.open=false;m.querySelector('summary').focus();}});});
  try{sessionStorage.removeItem('museum-entry');}catch{}
  const map=$('#map-data');if(!map)return;
- const aliases={intro:'/badazuo-craft-museum/preface/',catalog:'/badazuo-craft-museum/catalog/',building:'/badazuo-craft-museum/cooperation/',sequence:'/badazuo-craft-museum/cooperation/',moving:'/badazuo-craft-museum/motions/','moving-crafts':'/badazuo-craft-museum/motions/'};
+ const aliases={intro:'/badazuo-craft-museum-/preface/',catalog:'/badazuo-craft-museum-/catalog/',building:'/badazuo-craft-museum-/cooperation/',sequence:'/badazuo-craft-museum-/cooperation/',moving:'/badazuo-craft-museum-/motions/','moving-crafts':'/badazuo-craft-museum-/motions/'};
  if(aliases[location.hash.slice(1)]){location.replace(aliases[location.hash.slice(1)]);return;}
  const points=JSON.parse(map.textContent),world=$('.map-world'),caption=$('.map-instruction'),cache=new Map();let travel=false;
  function prepare(id,href){

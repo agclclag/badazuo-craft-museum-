@@ -1,5 +1,5 @@
 
-@font-face{font-family:WenKaiComplete;src:url('/badazuo-craft-museum/assets/fonts/wenkai-complete.ttf') format('truetype');font-display:swap;font-weight:400}
+@font-face{font-family:WenKaiComplete;src:url('/badazuo-craft-museum-/assets/fonts/wenkai-complete.ttf') format('truetype');font-display:swap;font-weight:400}
 .case-page,.case-craft-panel,.craft-dock{--font:WenKai,WenKaiComplete,KaiTi,STKaiti,serif;font-family:var(--font)}
 .case-page button,.case-page summary,.case-craft-panel button{font-family:inherit}
 .craft-dock .dock-panels{grid-template-columns:repeat(5,minmax(0,1fr))}
