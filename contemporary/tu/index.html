@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>光明村抗震夯土示范住宅 · 八大作营造图谱</title><link rel="icon" href="/badazuo-craft-museum/assets/favicon.svg"><link rel="stylesheet" href="/badazuo-craft-museum/style.css?v=55"><link rel="stylesheet" href="/badazuo-craft-museum/contemporary.css"></head><body class="case-page"><main class="case-scroll"><a href="/badazuo-craft-museum/contemporary/#tu">← 返回八作案例</a>
+<header class="case-masthead"><p class="case-meta">土作 · 云南鲁甸 · 震后重建</p><h1>光明村抗震夯土示范住宅</h1></header>
+<figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/tu.jpg" alt="光明村示范住宅的夯土墙" loading="lazy"><figcaption><strong>光明村示范住宅的夯土墙</strong><br>看墙面一层层的横向纹理，再与下方剖面对照。这些层理来自分次装填、夯实。<small>图片来源 <a href="https://www.metalocus.es/en/news/chinese-university-hong-kongs-post-earthquake-reconstruction-guangming-village-winner-2017-waf-prize" target="_blank" rel="noopener noreferrer">香港中文大学项目影像，经 Metalocus 发布 ↗</a></small></figcaption></figure>
+<div class="case-layout"><figure class="case-figure"><svg class="case-drawing" viewBox="0 0 550 370" role="img" aria-label="夯土墙剖面" xmlns="http://www.w3.org/2000/svg"><g stroke="#594734" stroke-width="1.6" stroke-linejoin="round">
+ <path fill="#ad744f" d="M100 245h345v52H100z"/><path fill="#d6a075" d="M130 100h285v145H130z"/>
+ <path fill="none" d="M130 125h285m-285 25h285m-285 25h285m-285 25h285m-285 25h285"/>
+ <path fill="#b6a68f" d="M115 75h315v25H115z"/><path class="signal" d="M155 75v187m235-187v187"/></g><circle class="case-marker" cx="145" cy="158" r="17" fill="none" stroke="#a13d2b" stroke-width="3"/></svg>
+<div class="case-controls" aria-label="图解步骤"><button type="button" data-case-step="0" aria-pressed="true">分层夯土</button><button type="button" data-case-step="1" aria-pressed="false">加强连接</button><button type="button" data-case-step="2" aria-pressed="false">用于重建</button><button type="button" id="case-play">播放图解</button></div>
+<figcaption><span class="case-current" aria-live="polite"><strong id="case-stage">分层夯土</strong><span id="case-explainer">把地方生土逐层夯成墙。</span></span><span class="case-caption">夯土墙剖面 · 技艺示意</span></figcaption></figure>
+<article class="case-copy" aria-labelledby="case-technique"><h2 id="case-technique">分层夯筑</h2><p>村民熟悉的生土建造进入现代住宅重建。观察墙体的分层夯筑与构造连接如何配合。</p><details><summary>展开案例与构造细节</summary><p>香港中文大学团队以光明村震后重建为试点，把当地夯土工艺与材料配比、夯筑工具和抗震构造的改良结合起来。</p><h3>为何选择夯土</h3><p>震后重建的关键是同时回应安全与地方可实施性。就地取材与本地施工经验，使生土仍是一种可操作的材料选择。</p><h3>从墙片看构造</h3><p>夯出的墙体并不能独自解释抗震。读图时把墙体、基础与顶部连接合在一起看，才能理解材料、工序和整体约束如何配合。</p><h3>与传统技艺的联系</h3><p>香港中文大学团队以示范住宅验证改良的夯土技术，案例的价值在于把地方经验变成可研究、可示范的现代施工方法。</p><p>水平线表示逐层夯筑，朱线提示应同时观察墙体与上下构造的连接。</p></details><p><a href="https://www.cpr.cuhk.edu.hk/en/press/cuhks-sustainable-and-anti-seismic-earth-house-won-international-architectural-house-award/" target="_blank" rel="noopener noreferrer">香港中文大学项目报告 ↗</a></p></article></div>
+<script>
+(() => {
+ const steps=[["分层夯土","把地方生土逐层夯成墙。",145,158],["加强连接","把墙体与上下构造作为整体考虑。",389,96],["用于重建","让改良夯土用于震后住宅。",265,254]];
+ const buttons=[...document.querySelectorAll('[data-case-step]')];
+ const play=document.querySelector('#case-play'), marker=document.querySelector('.case-marker');
+ let timer;
+ function show(index){
+  const [title,description,x,y]=steps[index];
+  document.querySelector('#case-stage').textContent=title;
+  document.querySelector('#case-explainer').textContent=description;
+  marker.setAttribute('cx',x); marker.setAttribute('cy',y);
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ function stop(){clearInterval(timer);timer=undefined;play.textContent='播放图解';}
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{stop();show(i);}));
+ play.addEventListener('click',()=>{
+  if(timer!==undefined){stop();return;}
+  let index=0;
+  show(index);play.textContent='停止播放';
+  timer=setInterval(()=>{index++;if(index===steps.length)stop();else show(index);},2500);
+ });
+})();
+</script><nav class="case-nav" aria-label="其他工种案例"><a href="/badazuo-craft-museum/contemporary/tu/" aria-current="page">土作</a><a href="/badazuo-craft-museum/contemporary/shi/">石作</a><a href="/badazuo-craft-museum/contemporary/da/">搭材作</a><a href="/badazuo-craft-museum/contemporary/mu/">木作</a><a href="/badazuo-craft-museum/contemporary/wa/">瓦作</a><a href="/badazuo-craft-museum/contemporary/you/">油作</a><a href="/badazuo-craft-museum/contemporary/cai/">彩画作</a><a href="/badazuo-craft-museum/contemporary/biao/">裱糊作</a></nav></main></body></html>

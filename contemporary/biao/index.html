@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>高柳町交流中心 · 八大作营造图谱</title><link rel="icon" href="/badazuo-craft-museum/assets/favicon.svg"><link rel="stylesheet" href="/badazuo-craft-museum/style.css?v=55"><link rel="stylesheet" href="/badazuo-craft-museum/contemporary.css"></head><body class="case-page"><main class="case-scroll"><a href="/badazuo-craft-museum/contemporary/#biao">← 返回八作案例</a>
+<header class="case-masthead"><p class="case-meta">裱糊作 · 日本新潟 · 社区公共建筑</p><h1>高柳町交流中心</h1></header>
+<figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/biao2.jpg" alt="高柳町交流中心室内" loading="lazy"><figcaption><strong>高柳町交流中心室内</strong><br>先看室内各表面的连续关系，再对照下方示意理解墙面和地面如何组织成整体。<small>图片来源 <a href="https://kkaa.co.jp/en/project/takayanagi-community-center/" target="_blank" rel="noopener noreferrer">摄影：藤塚光政 · 隈研吾事务所 ↗</a></small></figcaption></figure><figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/biao.jpg" alt="高柳町交流中心外观" loading="lazy"><figcaption><strong>高柳町交流中心外观</strong><br>从室外看，透光界面把室内暖光带到建筑外侧。<small>图片来源 <a href="https://kkaa.co.jp/en/project/takayanagi-community-center/" target="_blank" rel="noopener noreferrer">摄影：藤塚光政 · 隈研吾事务所 ↗</a></small></figcaption></figure>
+<div class="case-layout"><figure class="case-figure"><svg class="case-drawing" viewBox="0 0 550 370" role="img" aria-label="连续和纸覆面" xmlns="http://www.w3.org/2000/svg"><g stroke="#594734" stroke-width="1.6" stroke-linejoin="round">
+ <path fill="#e9d7b4" d="M122 85h280v157H122z"/><path fill="#d2b990" d="M73 112l49-27v157l-49 30z"/><path fill="#e3caa0" d="M122 242h280l82 68H73z"/>
+ <path fill="none" d="M192 85v157m70-157v157m70-157v157m-210-101h280m-280 57h280M192 242l-32 68m102-68v68m70-68 35 68M97 277h348"/>
+ <path class="signal" d="M122 242h280"/></g><circle class="case-marker" cx="185" cy="151" r="17" fill="none" stroke="#a13d2b" stroke-width="3"/></svg>
+<div class="case-controls" aria-label="图解步骤"><button type="button" data-case-step="0" aria-pressed="true">选用手工纸</button><button type="button" data-case-step="1" aria-pressed="false">拼接覆盖</button><button type="button" data-case-step="2" aria-pressed="false">连接墙地</button><button type="button" id="case-play">播放图解</button></div>
+<figcaption><span class="case-current" aria-live="polite"><strong id="case-stage">选用手工纸</strong><span id="case-explainer">地方和纸成为现代室内覆面。</span></span><span class="case-caption">连续和纸覆面 · 技艺示意</span></figcaption></figure>
+<article class="case-copy" aria-labelledby="case-technique"><h2 id="case-technique">从贴面到室内连续表皮</h2><p>纸张的铺贴、接缝与触感成为室内设计的一部分。沿地面与墙面交界观察，同类材料如何让多个界面读成一个连续空间。</p><details><summary>展开案例与构造细节</summary><p>隈研吾事务所与当地造纸工匠合作，在现代社区公共建筑中使用手工和纸。项目把纸从单件屏障扩展为墙面、地面等多处的室内覆面。</p><h3>纸从物件变成覆面</h3><p>传统糊饰通过薄层改变室内的质感与色调。高柳町项目把地方手工纸用于现代社区空间，工匠制造的材料直接参与新建筑的室内完成面。</p><h3>从接缝读空间</h3><p>看墙面和地面如何延续纸的颜色与纤维质感，也看边缘和接缝如何区分各个界面。纸的尺度从单张变为整片房间，细部则仍可以从材料的接续方式辨认。</p><h3>与传统技艺的联系</h3><p>和纸工艺与中国裱糊的谱系各自独立。两者在此对照的是薄片材料怎样贴附于基底并组织室内表面。</p><p>纸面分块沿墙面展开，并延伸到地面。线条标出不同界面的铺贴边界。</p></details><p><a href="https://kkaa.co.jp/en/project/takayanagi-community-center/" target="_blank" rel="noopener noreferrer">隈研吾事务所项目资料 ↗</a></p></article></div>
+<script>
+(() => {
+ const steps=[["选用手工纸","地方和纸成为现代室内覆面。",185,151],["拼接覆盖","纸面分块铺到各个室内界面。",263,218],["连接墙地","同一种材料让墙面与地面相互呼应。",330,253]];
+ const buttons=[...document.querySelectorAll('[data-case-step]')];
+ const play=document.querySelector('#case-play'), marker=document.querySelector('.case-marker');
+ let timer;
+ function show(index){
+  const [title,description,x,y]=steps[index];
+  document.querySelector('#case-stage').textContent=title;
+  document.querySelector('#case-explainer').textContent=description;
+  marker.setAttribute('cx',x); marker.setAttribute('cy',y);
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ function stop(){clearInterval(timer);timer=undefined;play.textContent='播放图解';}
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{stop();show(i);}));
+ play.addEventListener('click',()=>{
+  if(timer!==undefined){stop();return;}
+  let index=0;
+  show(index);play.textContent='停止播放';
+  timer=setInterval(()=>{index++;if(index===steps.length)stop();else show(index);},2500);
+ });
+})();
+</script><nav class="case-nav" aria-label="其他工种案例"><a href="/badazuo-craft-museum/contemporary/tu/">土作</a><a href="/badazuo-craft-museum/contemporary/shi/">石作</a><a href="/badazuo-craft-museum/contemporary/da/">搭材作</a><a href="/badazuo-craft-museum/contemporary/mu/">木作</a><a href="/badazuo-craft-museum/contemporary/wa/">瓦作</a><a href="/badazuo-craft-museum/contemporary/you/">油作</a><a href="/badazuo-craft-museum/contemporary/cai/">彩画作</a><a href="/badazuo-craft-museum/contemporary/biao/" aria-current="page">裱糊作</a></nav></main></body></html>

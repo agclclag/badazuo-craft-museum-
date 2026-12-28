@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>梼原木桥博物馆 · 八大作营造图谱</title><link rel="icon" href="/badazuo-craft-museum/assets/favicon.svg"><link rel="stylesheet" href="/badazuo-craft-museum/style.css?v=55"><link rel="stylesheet" href="/badazuo-craft-museum/contemporary.css"></head><body class="case-page"><main class="case-scroll"><a href="/badazuo-craft-museum/contemporary/#mu">← 返回八作案例</a>
+<header class="case-masthead"><p class="case-meta">木作 · 日本高知 · 木构公共建筑</p><h1>梼原木桥博物馆</h1></header>
+<figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/mu.jpg" alt="梼原木桥博物馆桥下木构" loading="lazy"><figcaption><strong>梼原木桥博物馆桥下木构</strong><br>沿中间支点向上看，短木件逐层向外伸出，过渡到上方较宽的桥体。<small>图片来源 <a href="https://kkaa.co.jp/en/project/yusuhara-wooden-bridge-museum/" target="_blank" rel="noopener noreferrer">摄影：太田拓実 · 隈研吾事务所 ↗</a></small></figcaption></figure>
+<div class="case-layout"><figure class="case-figure"><svg class="case-drawing" viewBox="0 0 550 370" role="img" aria-label="木构叠挑" xmlns="http://www.w3.org/2000/svg"><g stroke="#594734" stroke-width="1.6" stroke-linejoin="round">
+ <path fill="#986b49" d="M212 238h35v75h-35zm103 0h35v75h-35z"/>
+ <g fill="#bc9064"><path d="M192 226h178v24H192z"/><path d="M169 203h224v24H169z"/><path d="M145 180h272v24H145z"/><path d="M123 157h316v24H123z"/><path d="M95 134h372v24H95z"/></g>
+ <path fill="#d5ad7d" d="M71 103h420v31H71z"/><path class="signal" d="m179 250-76-101m274 101 76-101"/></g><circle class="case-marker" cx="228" cy="279" r="17" fill="none" stroke="#a13d2b" stroke-width="3"/></svg>
+<div class="case-controls" aria-label="图解步骤"><button type="button" data-case-step="0" aria-pressed="true">建立支点</button><button type="button" data-case-step="1" aria-pressed="false">分层叠挑</button><button type="button" data-case-step="2" aria-pressed="false">接通桥面</button><button type="button" id="case-play">播放图解</button></div>
+<figcaption><span class="case-current" aria-live="polite"><strong id="case-stage">建立支点</strong><span id="case-explainer">桥面需要跨越道路。</span></span><span class="case-caption">木构叠挑 · 技艺示意</span></figcaption></figure>
+<article class="case-copy" aria-labelledby="case-technique"><h2 id="case-technique">木构叠挑</h2><p>以跨文化案例对照木作的层叠出挑。观察短木构件逐层伸出，如何形成整座桥的跨度。</p><details><summary>展开案例与构造细节</summary><p>隈研吾事务所把日本传统悬臂木桥的叠挑做法用于跨路连桥，连接道路两侧设施，并在桥内设置展览空间。</p><h3>短木件如何跨越道路</h3><p>桥既跨越道路，又为公共设施提供联系和展览空间，因此木构系统要同时处理跨度、支承和人的通行。</p><h3>从支点到桥面</h3><p>叠挑使每层木构件比下层多伸出一段，逐步缩短桥面需要跨过的距离。把构件的出挑方向和桥面的使用位置对应起来，能读到结构与空间是一起生成的。</p><h3>与传统技艺的联系</h3><p>这是日本木构技术与中国木作构造思维的对照，比较的是短构件组合成较大跨度的办法。</p><p>由下往上看各层木件逐步伸出的关系，理解短构件怎样支承上方桥面。</p></details><p><a href="https://kkaa.co.jp/en/project/yusuhara-wooden-bridge-museum/" target="_blank" rel="noopener noreferrer">隈研吾建筑都市设计事务所 ↗</a></p></article></div>
+<script>
+(() => {
+ const steps=[["建立支点","桥面需要跨越道路。",228,279],["分层叠挑","上层比下层多伸出一段。",381,185],["接通桥面","叠挑体系支承上方通行与展览。",282,119]];
+ const buttons=[...document.querySelectorAll('[data-case-step]')];
+ const play=document.querySelector('#case-play'), marker=document.querySelector('.case-marker');
+ let timer;
+ function show(index){
+  const [title,description,x,y]=steps[index];
+  document.querySelector('#case-stage').textContent=title;
+  document.querySelector('#case-explainer').textContent=description;
+  marker.setAttribute('cx',x); marker.setAttribute('cy',y);
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ function stop(){clearInterval(timer);timer=undefined;play.textContent='播放图解';}
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{stop();show(i);}));
+ play.addEventListener('click',()=>{
+  if(timer!==undefined){stop();return;}
+  let index=0;
+  show(index);play.textContent='停止播放';
+  timer=setInterval(()=>{index++;if(index===steps.length)stop();else show(index);},2500);
+ });
+})();
+</script><nav class="case-nav" aria-label="其他工种案例"><a href="/badazuo-craft-museum/contemporary/tu/">土作</a><a href="/badazuo-craft-museum/contemporary/shi/">石作</a><a href="/badazuo-craft-museum/contemporary/da/">搭材作</a><a href="/badazuo-craft-museum/contemporary/mu/" aria-current="page">木作</a><a href="/badazuo-craft-museum/contemporary/wa/">瓦作</a><a href="/badazuo-craft-museum/contemporary/you/">油作</a><a href="/badazuo-craft-museum/contemporary/cai/">彩画作</a><a href="/badazuo-craft-museum/contemporary/biao/">裱糊作</a></nav></main></body></html>

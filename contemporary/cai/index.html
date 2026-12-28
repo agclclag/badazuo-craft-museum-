@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2015 年蛇形画廊展亭 · 八大作营造图谱</title><link rel="icon" href="/badazuo-craft-museum/assets/favicon.svg"><link rel="stylesheet" href="/badazuo-craft-museum/style.css?v=55"><link rel="stylesheet" href="/badazuo-craft-museum/contemporary.css"></head><body class="case-page"><main class="case-scroll"><a href="/badazuo-craft-museum/contemporary/#cai">← 返回八作案例</a>
+<header class="case-masthead"><p class="case-meta">彩画作 · 英国伦敦 · 临时展亭</p><h1>2015 年蛇形画廊展亭</h1></header>
+<figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/cai.jpg" alt="蛇形画廊展亭夜景" loading="lazy"><figcaption><strong>蛇形画廊展亭夜景</strong><br>沿通道观察相邻色区。光穿过半透明薄膜后，让色彩进入空间。<small>图片来源 <a href="https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2015-designed-selgascano/" target="_blank" rel="noopener noreferrer">摄影：Iwan Baan · Serpentine ↗</a></small></figcaption></figure>
+<div class="case-layout"><figure class="case-figure"><svg class="case-drawing" viewBox="0 0 550 370" role="img" aria-label="双层色膜与光线" xmlns="http://www.w3.org/2000/svg"><g stroke="#594734" stroke-width="1.6" stroke-linejoin="round">
+ <g fill-opacity=".66"><path fill="#dd7680" d="M76 103 264 75l-33 166-148 40z"/><path fill="#74a8a2" d="M172 116l180-51 125 102-185 79z"/><path fill="#ebb758" d="M150 245l168-107 145 128-228 55z"/></g>
+ <path class="signal" d="m67 58 340 230m-222-251 304 198"/></g><circle class="case-marker" cx="151" cy="167" r="17" fill="none" stroke="#a13d2b" stroke-width="3"/></svg>
+<div class="case-controls" aria-label="图解步骤"><button type="button" data-case-step="0" aria-pressed="true">分区设色</button><button type="button" data-case-step="1" aria-pressed="false">两层叠色</button><button type="button" data-case-step="2" aria-pressed="false">用光塑造空间</button><button type="button" id="case-play">播放图解</button></div>
+<figcaption><span class="case-current" aria-live="polite"><strong id="case-stage">分区设色</strong><span id="case-explainer">不同颜色分布在半透明膜片上。</span></span><span class="case-caption">双层色膜与光线 · 技艺示意</span></figcaption></figure>
+<article class="case-copy" aria-labelledby="case-technique"><h2 id="case-technique">从表面设色到彩色光环境</h2><p>这是设色逻辑的跨案例对照。传统彩画借构件与分区组织色彩，这里颜色进入围护层，改变透进空间的光，也让行走中的视野不断变化。</p><details><summary>展开案例与构造细节</summary><p>selgascano 用多个颜色的半透明 ETFE 薄膜形成双层外皮。色片经过拼接与交叠，在入口、夹层通道与展亭内部形成不同的透光和色彩体验。</p><h3>把颜色放进围护系统</h3><p>双层透明与半透明色膜让颜色成为围护的物理属性。日光透过膜之后，观看者同时感受到材料颜色和被过滤的光。</p><h3>从表面图案到行走序列</h3><p>色片在两层之间相遇，有些部位形成叠色，有些部位将视线导向外部。移动时，膜面重叠范围与入射光变化，色彩组织因此沿行走路线展开。</p><h3>与传统技艺的联系</h3><p>这是营造逻辑的类比，项目没有采用官式彩画工艺。对照的是用建筑单元、色彩分区和观看路径共同组织视觉秩序。</p><p>两层半透明色片开启不同的透光路径，交叠处颜色随视点变化。</p></details><p><a href="https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2015-designed-selgascano/" target="_blank" rel="noopener noreferrer">蛇形画廊项目记录 ↗</a></p></article></div>
+<script>
+(() => {
+ const steps=[["分区设色","不同颜色分布在半透明膜片上。",151,167],["两层叠色","交叠区域的色彩随观看位置改变。",248,183],["用光塑造空间","色膜让穿过展亭的日光也带上颜色。",346,247]];
+ const buttons=[...document.querySelectorAll('[data-case-step]')];
+ const play=document.querySelector('#case-play'), marker=document.querySelector('.case-marker');
+ let timer;
+ function show(index){
+  const [title,description,x,y]=steps[index];
+  document.querySelector('#case-stage').textContent=title;
+  document.querySelector('#case-explainer').textContent=description;
+  marker.setAttribute('cx',x); marker.setAttribute('cy',y);
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ function stop(){clearInterval(timer);timer=undefined;play.textContent='播放图解';}
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{stop();show(i);}));
+ play.addEventListener('click',()=>{
+  if(timer!==undefined){stop();return;}
+  let index=0;
+  show(index);play.textContent='停止播放';
+  timer=setInterval(()=>{index++;if(index===steps.length)stop();else show(index);},2500);
+ });
+})();
+</script><nav class="case-nav" aria-label="其他工种案例"><a href="/badazuo-craft-museum/contemporary/tu/">土作</a><a href="/badazuo-craft-museum/contemporary/shi/">石作</a><a href="/badazuo-craft-museum/contemporary/da/">搭材作</a><a href="/badazuo-craft-museum/contemporary/mu/">木作</a><a href="/badazuo-craft-museum/contemporary/wa/">瓦作</a><a href="/badazuo-craft-museum/contemporary/you/">油作</a><a href="/badazuo-craft-museum/contemporary/cai/" aria-current="page">彩画作</a><a href="/badazuo-craft-museum/contemporary/biao/">裱糊作</a></nav></main></body></html>

@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>光州漆壳（Urushi Shell） · 八大作营造图谱</title><link rel="icon" href="/badazuo-craft-museum/assets/favicon.svg"><link rel="stylesheet" href="/badazuo-craft-museum/style.css?v=55"><link rel="stylesheet" href="/badazuo-craft-museum/contemporary.css"></head><body class="case-page"><main class="case-scroll"><a href="/badazuo-craft-museum/contemporary/#you">← 返回八作案例</a>
+<header class="case-masthead"><p class="case-meta">油作 · 韩国光州 · 实验性公共装置</p><h1>光州漆壳（Urushi Shell）</h1></header>
+<figure class="case-photo"><img src="/badazuo-craft-museum/assets/case-photos/you2.jpg" alt="光州漆壳蜂窝夹层制作现场" loading="lazy"><figcaption><strong>光州漆壳蜂窝夹层制作现场</strong><br>照片里能看到尚未遮住的蜂窝芯。下方示意把两侧面层拉开，便于看清三者关系。<small>图片来源 <a href="https://gwangjufolly5.org/en/process/urushishell" target="_blank" rel="noopener noreferrer">光州 Folly 项目工艺记录 ↗</a></small></figcaption></figure>
+<div class="case-layout"><figure class="case-figure"><svg class="case-drawing" viewBox="0 0 550 370" role="img" aria-label="漆纤维面层与蜂窝芯" xmlns="http://www.w3.org/2000/svg"><g stroke="#594734" stroke-width="1.6" stroke-linejoin="round">
+ <path fill="none" d="M66 280Q92 108 265 101q172 7 214 179M120 280q37-127 145-132 105 3 157 132"/>
+ <path fill="none" d="M133 149l41 41m44-83 9 46m87-44-15 44m85-10-33 42"/>
+ <g transform="translate(285 0)"><path fill="#935a48" d="M10 70h115l49 22H59zM10 130h115l49 22H59z"/><path fill="#d2b18a" d="M10 96h115l49 22H59z"/><path fill="none" d="M37 106h115m-90-10 49 22m-22-22 49 22"/></g></g><circle class="case-marker" cx="399" cy="86" r="17" fill="none" stroke="#a13d2b" stroke-width="3"/></svg>
+<div class="case-controls" aria-label="图解步骤"><button type="button" data-case-step="0" aria-pressed="true">浸漆叠层</button><button type="button" data-case-step="1" aria-pressed="false">组合芯材</button><button type="button" data-case-step="2" aria-pressed="false">拼成壳体</button><button type="button" id="case-play">播放图解</button></div>
+<figcaption><span class="case-current" aria-live="polite"><strong id="case-stage">浸漆叠层</strong><span id="case-explainer">棉纤维浸漆，形成板的面层。</span></span><span class="case-caption">漆纤维面层与蜂窝芯 · 技艺示意</span></figcaption></figure>
+<article class="case-copy" aria-labelledby="case-technique"><h2 id="case-technique">从涂层到复合壳体</h2><p>转化发生在漆层的角色上。传统的涂覆、浸润与叠层变成设计复合构件的方法，漆与纤维形成的面层参与板件受力。</p><details><summary>展开案例与构造细节</summary><p>伊东丰雄团队把日本干漆工艺放大为可进入的壳体。团队将棉网浸漆制成面层，与纤维蜂窝芯组合为夹层板，再把板件连接成开口壳体。</p><h3>漆怎样进入受力构件</h3><p>传统干漆在模胎上叠放织物并施漆，脱胎后留下空心形体。漆壳利用相似的浸润与叠层原理，把漆纤维面层和芯材做成可测试的板件。</p><h3>从样板到开口壳体</h3><p>项目团队制作样板并进行加载试验，也比较了面板精度、板件与边缘的连接。为减少不规则板件和施工复杂度，最终采用单拱开口。</p><h3>与传统技艺的联系</h3><p>与油作的联系在于涂层、纤维和基层协作的材料逻辑。项目用的是日本天然漆和蜂窝夹层，结构与传统地仗不同。</p><p>看单块夹层板怎样叠合，再看相邻板件怎样接成壳体。</p></details><p><a href="https://gwangjufolly5.org/en/process/urushishell" target="_blank" rel="noopener noreferrer">光州 Folly 项目工艺记录 ↗</a></p></article></div>
+<script>
+(() => {
+ const steps=[["浸漆叠层","棉纤维浸漆，形成板的面层。",399,86],["组合芯材","面层与纤维蜂窝芯组成夹层板。",407,116],["拼成壳体","把预制板接成可进入的开口壳体。",132,201]];
+ const buttons=[...document.querySelectorAll('[data-case-step]')];
+ const play=document.querySelector('#case-play'), marker=document.querySelector('.case-marker');
+ let timer;
+ function show(index){
+  const [title,description,x,y]=steps[index];
+  document.querySelector('#case-stage').textContent=title;
+  document.querySelector('#case-explainer').textContent=description;
+  marker.setAttribute('cx',x); marker.setAttribute('cy',y);
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ }
+ function stop(){clearInterval(timer);timer=undefined;play.textContent='播放图解';}
+ buttons.forEach((button,i)=>button.addEventListener('click',()=>{stop();show(i);}));
+ play.addEventListener('click',()=>{
+  if(timer!==undefined){stop();return;}
+  let index=0;
+  show(index);play.textContent='停止播放';
+  timer=setInterval(()=>{index++;if(index===steps.length)stop();else show(index);},2500);
+ });
+})();
+</script><nav class="case-nav" aria-label="其他工种案例"><a href="/badazuo-craft-museum/contemporary/tu/">土作</a><a href="/badazuo-craft-museum/contemporary/shi/">石作</a><a href="/badazuo-craft-museum/contemporary/da/">搭材作</a><a href="/badazuo-craft-museum/contemporary/mu/">木作</a><a href="/badazuo-craft-museum/contemporary/wa/">瓦作</a><a href="/badazuo-craft-museum/contemporary/you/" aria-current="page">油作</a><a href="/badazuo-craft-museum/contemporary/cai/">彩画作</a><a href="/badazuo-craft-museum/contemporary/biao/">裱糊作</a></nav></main></body></html>
