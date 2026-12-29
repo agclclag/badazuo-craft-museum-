@@ -1,0 +1,25 @@
+name: Import verified Eight Crafts website
+on:
+  push:
+    branches: [main]
+    paths: ['museum.pack']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify files and create the website branch
+        run: |
+          set -eu
+          echo 'ba5c2ccc95fe5e91128e505046523a27cf2e5be480b032965d483abc5ac5634c  museum.pack' | sha256sum -c -
+          git fetch --no-tags https://github.com/jules787860-rgb/badazuo-craft-museum.git ddf5bff82d6036771995dbf9601ca1171866c7ee
+          git index-pack --stdin < museum.pack
+          site=85804508191b0998516a3fffc8433980934ff2e1
+          git fsck --no-reflogs "$site"
+          test "$(git ls-tree -r --name-only "$site" | wc -l)" -eq 413
+          git push origin "$site:refs/heads/gh-pages"
